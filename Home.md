@@ -1,1 +1,1 @@
-Welcome to the K4-tools wiki!
+Můžou být problémy s různými verzemi Fedory
